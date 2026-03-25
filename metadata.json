@@ -1,0 +1,5 @@
+{
+  "name": "SHIELD - Social Protection System",
+  "description": "System for Household Integration, Enrollment, and Livelihood Disbursements",
+  "requestFramePermissions": ["geolocation"]
+}
